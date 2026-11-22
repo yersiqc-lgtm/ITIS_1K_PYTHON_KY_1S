@@ -1,0 +1,1 @@
+classwork for the date 18.11.2026

@@ -17,7 +17,9 @@ Python exercises for the first semester at ITIS, organized by submission
 | `assignment_03` | `task3.py` |
 | `assignment_04` | `task4.py` |
 | `assignment_08` | `task8.py` |
-| `assignment_09` | `01_task`, `02_task`, `03_task`, `04_task` and `05_task`|
+| `assignment_09` | `01_task.py`, `02_task.py`, `03_task.py`, `04_task.py` and `05_task.py`|
+| `assignment_10` | `01_карточка_студента.py`,`02_банковский_счёт.py`, `03_корзина_магазина.py`, `04_кинотеатр.py`, `00_разминка.txt` |
+| `assignment_11` | `01_результат_теста.py`, `02_игрок.py`, `03_участник_клуба.py`|
 
 ## Homework
 
@@ -30,6 +32,9 @@ Python exercises for the first semester at ITIS, organized by submission
 | `assignment_10` | `task10.py` |
 | `assignment_11` | `bug_1.py` to `bug_4.py`, `ai_log.txt`, `report_ru.txt` |
 | `assignment_12` | `benchmark.py`, `recursion.py`, `test_recursion.py` |
+| `assignment_13` | `01_библиотека.py` ,`02_Библиотека_продвинутая.py`, `main.py`, `design.md` |
+
+## Practice
 
 ```sh
 python classwork/assignment_01/task1.py
