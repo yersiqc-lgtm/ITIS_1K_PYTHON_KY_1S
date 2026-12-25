@@ -34,6 +34,7 @@ Python exercises for the first semester at ITIS, organized by submission
 | `assignment_12` | `benchmark.py`, `recursion.py`, `test_recursion.py` |
 | `assignment_13` | `01_библиотека.py` ,`02_Библиотека_продвинутая.py`, `main.py`, `design.md` |
 | `assignment_14` | `01_student`, `03_cocktail`, `04_mro_kwargs`, `05_car`, `06_apple`, `07_circ`, `08_vector`, `09_linked_list`, `10_safediv`, `11_comparacion`, `12_shape_catalog_dzf` |
+| `assignment_15` | `expenses.py`, `test_expenses.py` |
 
 ## Practice
 
